@@ -1,0 +1,2 @@
+BASE_URL='Add your base url'
+DS_KEY='Deepseek-R1 key'
